@@ -1,0 +1,15 @@
+{
+  "name": "ts_proj",
+  "version": "1.0.0",
+  "description": "typescript project",
+  "license": "ISC",
+  "author": "Andrii Demchenko",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "dependencies": {
+    "typescript": "^7.0.2"
+  }
+}
