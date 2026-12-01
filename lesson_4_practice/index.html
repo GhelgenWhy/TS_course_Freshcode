@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>ts_proj</title>
+        <script src="./src/index.js" defer></script>
+    </head>
+    <body>
+        <h1>Age-pass</h1>
+        <form id="age-form" style="display: flex; flex-direction: column; width: 30%; gap: 10px">
+            <label for="user-name">Введіть своє ім'я</label>
+            <input type="text" name="user-name" id="user-name" required />
+            <label for="">Введіть свій вік</label>
+            <input type="number" name="user-age" id="user-age" required />
+            <button type="submit">Купити алкоголь</button>
+        </form>
+        <h2 style="color: #fac" id="age-res"></h2>
+    </body>
+</html>
