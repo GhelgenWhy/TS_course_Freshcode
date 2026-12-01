@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>ts_proj</title>
+        <script src="./src/index.js" defer></script>
+    </head>
+    <body>
+        <h1>Final task</h1>
+        <form
+            style="
+                background-color: rgba(244, 151, 213, 0.878);
+                display: flex;
+                width: 200px;
+                flex-direction: column;
+                gap: 8px;
+                border-radius: 16px;
+                padding: 10px;
+                border: solid black;
+            "
+            id="final-form">
+            <label for="user-name">Введіть своє ім'я: </label>
+            <input type="text" name="user-name" id="user-name" />
+            <label for="user-age">Введіть свій вік: </label>
+            <input type="number" name="user-age" id="user-age" />
+            <label for="user-favourite-colour">Оберіть ваш улюблений колір:</label>
+            <select name="user-favourite-colour" id="user-favourite-colour">
+                <option value="green">green</option>
+                <option value="pink">pink</option>
+                <option value="violet">violet</option>
+            </select>
+            <label for="user-hobby">Введіть ваше хоббі: </label>
+            <input type="text" name="user-hobby" id="user-hobby" />
+            <label for="user-experience"
+                >Введіть кількість років, скільки ти займаєшся своїм хоббі:</label
+            >
+            <input type="number" name="user-experience" id="user-experience" />
+            <button type="submit">Надіслати форму</button>
+        </form>
+        <hr />
+        <div id="result"></div>
+    </body>
+</html>
